@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cruz Alvaro, full stack developer</title>
+<meta name="description" content="Full stack developer in Chicago working in Python and React, with experience in financial data systems, enterprise platforms and bioinformatics tooling.">
+<meta property="og:title" content="Cruz Alvaro, full stack developer">
+<meta property="og:description" content="Python and React for data-heavy products, from trading systems to sequence analysis.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M2 8h20l8 8-8 8H2z' fill='%230b6e6e'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar wrap">
+  <a class="mark" href="#top">Cruz Alvaro</a>
+  <nav aria-label="Main">
+    <a href="#workbench">Workbench</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+<section class="hero wrap" id="top">
+  <h1>I build software for data that has to be right.</h1>
+  <p class="lede">I'm Cruz Alvaro, a full stack developer in Chicago. I work mostly in Python and React, and I've spent ten years on trading workflows, regulatory reporting, identity platforms and bioinformatics tooling.</p>
+  <p class="actions">
+    <a class="button" href="mailto:cruzalvaroremote@gmail.com">Email me</a>
+    <a href="https://www.linkedin.com/in/cruz-alvaro-a2a148449/">LinkedIn</a>
+    <a href="https://github.com/Alvarocruz76">GitHub</a>
+  </p>
+</section>
+
+<section class="wrap" aria-labelledby="track-title">
+  <h2 class="small" id="track-title">Career, drawn as a genome browser track</h2>
+  <div class="track-scroll" tabindex="0" role="region" aria-labelledby="track-title">
+    <div class="track" id="track"></div>
+  </div>
+</section>
+
+<section class="band" id="workbench">
+  <div class="wrap">
+    <h2>Sequence workbench</h2>
+    <p class="intro">Paste DNA or RNA, as FASTA or plain text. It finds open reading frames on both strands and translates them. Everything runs in your browser, so nothing is uploaded. The example is the human insulin gene's coding sequence.</p>
+    <div class="bench">
+      <form id="bench-form">
+        <label for="seq-input">Sequence</label>
+        <textarea id="seq-input" spellcheck="false" autocomplete="off" rows="9" aria-describedby="seq-status"></textarea>
+        <div class="controls">
+          <label for="min-orf">Shortest ORF</label>
+          <select id="min-orf">
+            <option value="10">10 aa</option>
+            <option value="20" selected>20 aa</option>
+            <option value="50">50 aa</option>
+            <option value="100">100 aa</option>
+          </select>
+          <button type="button" id="revcomp">Reverse complement</button>
+          <button type="button" id="reset">Load insulin</button>
+        </div>
+        <p id="seq-status" role="status"></p>
+      </form>
+      <div id="results">
+        <div class="map" id="orf-map"></div>
+        <h3 id="orf-title"></h3>
+        <p class="protein" id="protein"></p>
+        <div class="bases" id="bases" tabindex="0" role="region" aria-label="Nucleotide sequence"></div>
+      </div>
+    </div>
+    <p class="note">Plain JavaScript with no dependencies. <a href="seq.js">Read the analysis code</a> or <a href="tests/seq.test.js">its tests</a>.</p>
+  </div>
+</section>
+
+<section class="wrap" id="experience">
+  <h2>Experience</h2>
+
+  <article id="bellagent">
+    <header><h3>Bellagent</h3><p>Full Stack Developer<br>Feb 2024 to present</p></header>
+    <div>
+      <p class="sum">Customer identity and application security for enterprise teams in the United States and Asia.</p>
+      <ul>
+        <li>Design authentication and authorization workflows for customer identity and access management.</li>
+        <li>Build React and TypeScript interfaces used by three distributed product teams, plus Django and Node.js backend services.</li>
+        <li>Containerized the identity services on AWS, reducing drift between staging and production by 40%.</li>
+      </ul>
+      <p class="stack">Python, FastAPI, Django, React, TypeScript, PostgreSQL, Docker, AWS</p>
+    </div>
+  </article>
+
+  <article id="openai">
+    <header><h3>OpenAI</h3><p>Full Stack Developer<br>Feb 2022 to Jan 2024</p></header>
+    <div>
+      <p class="sum">A central application platform giving more than ten web and mobile clients the same backend services.</p>
+      <ul>
+        <li>Designed an offline-first architecture so field workers could keep submitting records without a connection, cutting failed submissions by 60%.</li>
+        <li>Led a cloud migration with no service interruption, moving over 500,000 records that included nested forms and photographic evidence.</li>
+        <li>Set up CI/CD and infrastructure pipelines that cut manual operational work by about 40%.</li>
+      </ul>
+      <p class="stack">Python, Node.js, React, TypeScript, PostgreSQL, Docker, AWS</p>
+    </div>
+  </article>
+
+  <article id="viget">
+    <header><h3>Viget</h3><p>Full Stack Developer<br>Mar 2018 to Jan 2022</p></header>
+    <div>
+      <p class="sum">Transaction processing and regulatory reporting for financial services clients.</p>
+      <ul>
+        <li>Reworked order processing to carry three times the volume in about a tenth of the time.</li>
+        <li>Delivered daily position reports to more than 200 brokerage clients through secure automated distribution.</li>
+        <li>Redesigned a market surveillance platform to meet MiFID II, with auditable reporting throughout.</li>
+      </ul>
+      <p class="stack">Python, JavaScript, PostgreSQL, Docker</p>
+    </div>
+  </article>
+
+  <article id="gsu">
+    <header><h3>Georgia State University</h3><p>Software Engineer<br>Nov 2016 to Mar 2018</p></header>
+    <div>
+      <p class="sum">Analytics and data management products for research and industry.</p>
+      <ul>
+        <li>Architected a sharded data environment with hubs in Hong Kong, New York and London.</li>
+        <li>Cut processing latency by roughly 40% on high-volume quote recording through PostgreSQL indexing and query work.</li>
+        <li>Prototyped parsing of FASTA, FASTQ, BAM and VCF files with Biopython, BLAST and SAMtools.</li>
+      </ul>
+      <p class="stack">Python, PostgreSQL, Biopython, BLAST, SAMtools</p>
+    </div>
+  </article>
+
+  <article id="education">
+    <header><h3>Education</h3></header>
+    <div>
+      <p><strong>Rovira i Virgili University</strong><br>Ph.D. research in Nutrition and Metabolism, International Mention, 2017 to 2021</p>
+      <p><strong>Illinois State University</strong><br>B.S. in Computer Science, 2013 to 2015</p>
+    </div>
+  </article>
+</section>
+
+<section class="wrap" id="skills">
+  <h2>Skills</h2>
+  <dl>
+    <div><dt>Backend</dt><dd>Python, FastAPI, Django, Node.js, C#/.NET, REST APIs</dd></div>
+    <div><dt>Frontend</dt><dd>TypeScript, React, Angular, Vue.js, D3.js, Plotly</dd></div>
+    <div><dt>Data</dt><dd>PostgreSQL, MySQL, MongoDB, Redis, NumPy, Pandas, SciPy</dd></div>
+    <div><dt>Bioinformatics</dt><dd>Biopython, BLAST, SAMtools, Nextflow, Snakemake, FASTA, FASTQ, BAM, VCF</dd></div>
+    <div><dt>Cloud and delivery</dt><dd>AWS, Azure, Google Cloud, Docker, Kubernetes, Terraform, GitHub Actions, GitLab CI/CD</dd></div>
+    <div><dt>Testing</dt><dd>Pytest, Jest, Playwright</dd></div>
+    <div><dt>AI</dt><dd>Large language models, retrieval-augmented generation, model inference APIs</dd></div>
+  </dl>
+</section>
+</main>
+
+<footer class="band" id="contact">
+  <div class="wrap">
+    <h2>Have a data-heavy product to build?</h2>
+    <p><a class="big" href="mailto:cruzalvaroremote@gmail.com">cruzalvaroremote@gmail.com</a></p>
+    <p>Chicago, Illinois. Also on <a href="https://www.linkedin.com/in/cruz-alvaro-a2a148449/">LinkedIn</a> and <a href="https://github.com/Alvarocruz76">GitHub</a>.</p>
+  </div>
+</footer>
+<script src="samples.js"></script>
+<script src="seq.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

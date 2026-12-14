@@ -2,7 +2,14 @@
 
 Full stack developer in Chicago, working mostly in Python and React. I've spent ten years on trading workflows, regulatory reporting, identity platforms and bioinformatics tooling.
 
-**[See my portfolio](https://alvarocruz76.github.io/my_portfolio/)**, which includes a DNA sequence workbench you can try in the browser.
+<a href="https://alvarocruz76.github.io/my_portfolio/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="portfolio-dark.png">
+    <img src="portfolio-light.png" alt="Cruz Alvaro's portfolio, with a career timeline from 2013 to today" width="100%">
+  </picture>
+</a>
+
+**[Open my portfolio](https://alvarocruz76.github.io/my_portfolio/)**, which includes a DNA sequence workbench you can try in the browser.
 
 ### Selected work
 
